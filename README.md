@@ -26,7 +26,7 @@ Looking for paid audit and bounty work — fixed-price audits with escrow, and i
 ## Security Tooling & Open-Source Repositories
 
 - **[`myhubstat/audits`](https://github.com/myhubstat/audits)** — Public smart contract & protocol security disclosures (written reports).
-- **[`myhubstat/evm-bounty-guard`](https://github.com/myhubstat/evm-bounty-guard)** — Static security analyzer for EVM/Solidity smart contracts. 5 detectors implemented (`EBG-001`–`EBG-005`, regex-based, `--json` output). 24 more detectors are described in `RULES.md` and not yet implemented.
+- **[`myhubstat/evm-bounty-guard`](https://github.com/myhubstat/evm-bounty-guard)** — Static security analyzer for EVM/Solidity smart contracts. 19 detectors implemented (`EBG-001`–`EBG-019`, regex-based, `--json` output), 38 fixtures, MIT. Latest release [v1.5.0](https://github.com/myhubstat/evm-bounty-guard/releases/tag/v1.5.0).
 
 ---
 
